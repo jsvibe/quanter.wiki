@@ -8,7 +8,8 @@
 
 [Project Home Page](https://github.com/jqrony/snizzle/wiki/Home) |
 [Source Repository](http://github.com/jqrony/snizzle) |
-[Deployed Source](https://jqrony.github.io/snizzle/dist/snizzle-min.js)
+[Deployed Source](https://jqrony.github.io/snizzle/dist/snizzle-min.js) |
+[Learn Snizzle](https://github.com/snizzle/wiki/Learn+Snizzle)
 
 Snizzle library does a lot with less code. It shortens the code used in your projects or web applications. Due to which the performance of your webapp or projects will remain good. It selects advanced and complicated selectors of DOM elements very easily and in less code. This will save you coding time and writing more code.
 
