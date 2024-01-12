@@ -89,12 +89,12 @@ How to use and configure Snizzle public API
 ## Public API
 #### `Snizzle(String selector, DOMNode context, Array results, /* Array seed (optional)*/);`
 The main function for finding elements. Uses querySelectorAll if available.<br>
-**Returns** (Array[]): All elements matching the selector
-__Parameters__ <br>
+**Returns** (Array[]): All elements matching the selector <br/>
+__Parameters__ <br/>
 **selector** A CSS selector or CSS :pseudo <br/>
 **context**  An element, document, or document fragment to use as the context for finding elements. Defaults to `document` <br/>
-**results**
-**seed**
+**results**  An array or an array-like object, to which Sizzle will append results. <br/>
+**seed(optional)** All document elements list, will set a new Context
 
 #### `Snizzle.matches(String selector, Array<DOMElement> elements)`
 **Returns** (Array[]): Elements in the array that match the given selector <br/>
