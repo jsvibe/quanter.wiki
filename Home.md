@@ -11,15 +11,15 @@
 [Deployed Source](https://jqrony.github.io/snizzle/dist/snizzle-min.js) |
 [Learn Snizzle](https://github.com/jqrony/snizzle/wiki/Learn-Snizzle)
 
-Snizzle library does a lot with less code. It shortens the code used in your projects or web applications. Due to which the performance of your webapp or projects will remain good. It selects advanced and complicated selectors of DOM elements very easily and in less code. This will save you coding time and writing more code.
-
 Snizzle library includes all types of selectors. This will prove to be a good useful library for your web applications and projects.
+
+Snizzle library does a lot with less code. It shortens the code used in your projects or web applications. Due to which the performance of your webapp or projects will remain good. It selects advanced and complicated selectors of DOM elements very easily and in less code. This will save you coding time and writing more code.
 
 ## Form Pseudo Selectors
 - `:get`/`:post` Form elements with the specified method `get` or `post`
-- `:required`
-- `:valid`/`:invalid`
-- `:optional`
+- `:required` Input required elements.
+- `:valid`/`:invalid` Input valid field elements. / Input invalid field elements.
+- `:optional` Element that does not have the `required` attribute set on it.
 - `:name` All form elements or Select elements with `name="username"` named value Like `username`.
 - `:writable` Writable none-readonly/none-disabled Input elements
 - `:input` Input elements
@@ -87,3 +87,6 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 # API
 How to use and configure Snizzle public API
 ## Public API
+### `Snizzle(String selector, DOMNode context, Array results, /* Array seed (optional)*/);`
+The main function for finding elements. Uses querySelectorAll if available.<br>
+**Returns** (Array[]): All elements matching the selector
