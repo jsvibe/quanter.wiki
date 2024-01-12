@@ -1,0 +1,1 @@
+Note: Browser support may differ between standalone Sizzle and libraries that include Sizzle. Please report issues on [Snizzle's issue tracker](https://github.com/jqrony/snizzle/issues), rather than the trackers for disparate libraries.
