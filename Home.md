@@ -39,8 +39,8 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:module` Script elements with type `module`
 
 ## Meta Pseudo Selectors
-- `:theme`
-- `:viewport`
+- `:theme` All theme-color or address-bar color-theme meta elements.
+- `:viewport` Meta viewport element. `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
 ## Containing Pseudo Selectors
 - `:contains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-sensitive.
@@ -61,13 +61,13 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 
 ## Others Pseduo Selectors
 - `:parent` Elements with at least one child node (either text or an element).
-- `:empty`
+- `:empty` The `:empty` represents any element that has no children.
 - `:not(h1)`
-- `:lang(en)`
-- `:target`
-- `:focus`
-- `:checked`
-- `:enabled`/`:disabled`
+- `:lang(en)` Selects all elements that match the specified language code.
+- `:target` Element `id` matching from origin #hash
+- `:focus` Focusable focused elements.
+- `:checked` Input checked elements or select in option selected elements.
+- `:enabled`/`:disabled` The `enabled` Select none-disabled Elements. and `disabled` Select disabled Elements.
 - `:root` Root elements `html`
 - `:selected` (option) elements that are currently selected
 - `:link` A proper valid anchor Elements with none-empty `href`
@@ -79,9 +79,9 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:offset` none-static position elements.
 - `:data(name)`
 - `:editable` Containing the `contenteditable=true` attribute.
-- `:active`
+- `:active` Focused or active Elements.
 - `:inline` Inline elements (img, input, meta, area...) etc.
-- `:charset(utf-8)`
+- `:charset(utf-8)` Selects all elements that match the specified charset code.
 
 # API
 How to use and configure Snizzle public API
