@@ -1,36 +1,31 @@
-<details open>
-<summary><code>:not()</code></summary><br>
-
-**HTML Elements**
+## :not()
+##### HTML Elements:
 ```html
 <li>list 1</li>
 <li class="_2nd">list 2</li>
 <li>list 3</li>
 <li>list 4</li>
 ```
-**Code**
+##### Code:
 ```js
 Snizzle("li:not(._2nd)");
 ```
-**Output:**
+##### Output:
 ```html
 <li>list 1</li>
 <li>list 3</li>
 <li>list 4</li>
 ```
 
-</details>
-<details>
-<summary><code>:has()</code></summary><br>
-
-**HTML Elements**
+## :has()
+##### HTML Elements:
 ```html
 <li>list 1</li>
 <li>list 2</li>
 <li><span>list 3<span></li>
 <li>list 4</li>
 ```
-**Code**
+##### Code:
 ```js
 Snizzle("li:has(span)");
 ```
@@ -39,64 +34,55 @@ Snizzle("li:has(span)");
 <li><span>list 3<span></li>
 ```
 
-</details>
-<details>
-<summary><code>:filter()</code></summary><br>
-
-**HTML Elements**
+## :filter()
+##### HTML Elements:
 ```html
 <li>list 1</li>
 <li class="_2nd">list 2</li>
 <li>list 3</li>
 <li>list 4</li>
 ```
-**Code**
+##### Code:
 ```js
 Snizzle("li:filter(._2nd)");
 ```
-**Output:**
+##### Output:
 ```html
 <li class="_2nd">list 2</li>
 ```
 
-</details>
-<details>
-<summary><code>:contains()</code></summary><br>
-
-**HTML Elements**
+## :contains()
+##### HTML Elements
 ```html
 <h1>first Header tag</h1>
 <h1>second header tag</h1>
 <h1>third header of size 32px</h1>
 ```
-**Code**
+##### Code:
 ```js
 // case-sensitive method
 Snizzle("h1:contains('Header')");
 ```
-**Output:**
+##### Output:
 ```html
 <!-- case-sensitive -->
 <h1>first Header tag</h1>
 ```
 
-</details>
-<details>
-<summary><code>:icontains()</code></summary><br>
-
-**HTML Elements**
+## :icontains()
+##### HTML Elements:
 ```html
 <h1>1 feet is Equal to 12inch</h1>
 <h1>12 inch is equaL to 1feet</h1>
 <h1>1km is equal to 1000meter</h1>
 <h1>1000meter is eQual to 1km</h1>
 ```
-**Code**
+##### Code:
 ```js
 // case-insensitive
 Snizzle("h1:icontains('equal')");
 ```
-**Output:**
+##### Output:
 ```html
 <!-- case-insensitive -->
 <h1>1 feet is Equal to 12inch</h1>
@@ -105,685 +91,438 @@ Snizzle("h1:icontains('equal')");
 <h1>1000meter is eQual to 1km</h1>
 ```
 
-</details>
-<details>
-<summary><code>:match()</code></summary><br>
-
-**HTML Elements**
+## :match()
+##### HTML Elements:
 ```html
 <h1>1 feet is Equal to 12inch</h1>
 <h1>12 inch is equaL to 1feet</h1>
 <h1>1km is equal to 1000meter</h1>
 <h1>1000meter is eQual to 1km</h1>
 ```
-**Code**
+##### Code:
 ```js
 Snizzles("h1:match(\\d+inch)");
 ```
-**Output:**
+##### Output:
 ```html
 <h1>1 feet is Equal to 12inch</h1>
 <h1>12 inch is equaL to 1feet</h1>
 ```
 
-</details>
-<details>
-<summary><code>:lang()</code></summary><br>
-
-**HTML Elements**
+## :lang()
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
 
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
+## :
+#### HTML Elements:
 ```html
 ```
-**Code**
+#### Code:
 ```js
-
 ```
-**Output:**
+#### Output:
 ```html
 ```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
-<details>
-<summary><code>:not</code></summary><br>
-
-**HTML Elements**
-```html
-```
-**Code**
-```js
-
-```
-**Output:**
-```html
-```
-
-</details>
