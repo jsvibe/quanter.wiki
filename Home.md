@@ -82,3 +82,7 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:active`
 - `:inline` Inline elements (img, input, meta, area...) etc.
 - `:charset(utf-8)`
+
+# API
+How to use and configure Snizzle public API
+## Public API
