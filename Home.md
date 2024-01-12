@@ -47,7 +47,7 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:match(REGEX)` Elements with textContent containing the word '/(?:foo|bar)/' Regular-expression.
 - `:icontains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-insensitive.
 
-## 
+## CSS3 Pseudo Selectors
 - `:nth-last-of-type(n)`
 - `:first-child`
 - `:first-of-type`
@@ -60,5 +60,25 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:nth-last-child(n)`
 
 ## Others Pseduo Selectors
-- `:`
-- `:`
+- `:parent` Elements with at least one child node (either text or an element).
+- `:empty`
+- `:not(h1)`
+- `:lang(en)`
+- `:target`
+- `:focus`
+- `:checked`
+- `:enabled`/`:disabled`
+- `:root` Root elements `html`
+- `:selected` (option) elements that are currently selected
+- `:link` A proper valid anchor Elements with none-empty `href`
+- `:filter(h2)`
+- `:has(input)`
+- `:visible`/`:hidden` hidden or visible elements. Support (visibility, hidden, display)
+- `:header` Header elements (h1, h2, h3, h4, h5, h6).
+- `:animated` Elements that have `CSS` animation.
+- `:offset` none-static position elements.
+- `:data(name)`
+- `:editable` Containing the `contenteditable=true` attribute.
+- `:active`
+- `:inline` Inline elements (img, input, meta, area...) etc.
+- `:charset(utf-8)`
