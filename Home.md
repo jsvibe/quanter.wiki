@@ -16,7 +16,7 @@ Snizzle library does a lot with less code. It shortens the code used in your pro
 Snizzle library includes all types of selectors. This will prove to be a good useful library for your web applications and projects.
 
 ## Form Pseudo Selectors
-- `get`/`post` Form elements with the specified method `get` or `post`
+- `:get`/`:post` Form elements with the specified method `get` or `post`
 - `:required`
 - `:valid`/`:invalid`
 - `:optional`
