@@ -1,1 +1,1 @@
-Welcome to the snizzle wiki!
+## Browser Support
