@@ -1,1 +1,7 @@
-## Browser Support
+[![npm version](https://img.shields.io/npm/v/snizzle?style=flat-square)](https://www.npmjs.com/package/snizzle)
+[![pseudos](https://img.shields.io/badge/%3Apseudos-50%2B-blue?style=flat-square)](https://)
+[![cdn link](https://img.shields.io/badge/CDN%20Link-%E2%86%97-blue?style=flat-square)](https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js)
+[![followers](https://img.shields.io/github/followers/jqrony?style=flat-square)](https://github.com/jqrony)
+[![download](https://img.shields.io/badge/download-snizzle-blue?style=flat-square)](https://www.jsdelivr.com/package/npm/snizzle)
+[![npm dependents](https://img.shields.io/librariesio/dependents/npm/snizzle?style=flat-square&color=blue)](https://www.npmjs.com/browse/depended/snizzle)
+[![release date](https://img.shields.io/github/release-date/jqrony/snizzle?style=flat-square&color=blue)](https://github.com/jqrony/snizzle/releases/latest)
