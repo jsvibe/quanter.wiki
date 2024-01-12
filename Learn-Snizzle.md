@@ -1,528 +1,84 @@
-## :not()
-**HTML Elements**
-```html
-<li>list 1</li>
-<li class="_2nd">list 2</li>
-<li>list 3</li>
-<li>list 4</li>
-```
-**Code**
-```js
-Snizzle("li:not(._2nd)");
-```
-**Output**
-```html
-<li>list 1</li>
-<li>list 3</li>
-<li>list 4</li>
-```
+## :get
+## :post
+## :required
+## :valid
+## :invalid
+## :optional
+## :name
+## :writable
+## :input
+## :button
+## :checkbox
+## :file
+## :image
+## :password
+## :radio
+## :reset
+## :submit
+## :text
+## :search
+## :range
+## :url
+## :color
+## :email
+## :tel
+## :number
 
-## :has()
-**HTML Elements**
-```html
-<li>list 1</li>
-<li>list 2</li>
-<li><span>list 3<span></li>
-<li>list 4</li>
-```
-**Code**
-```js
-Snizzle("li:has(span)");
-```
-**Output****
-```html
-<li><span>list 3<span></li>
-```
+## :center
+## :skip()
+## :first
+## :last
+## :eq()
+## :nth()
+## :lt()
+## :gt()
+## :odd
+## :even
 
-## :filter()
-**HTML Elements**
-```html
-<li>list 1</li>
-<li class="_2nd">list 2</li>
-<li>list 3</li>
-<li>list 4</li>
-```
-**Code**
-```js
-Snizzle("li:filter(._2nd)");
-```
-**Output**
-```html
-<li class="_2nd">list 2</li>
-```
+## :intscript
+## :module
+## :json
+## :extscript
+
+## :theme
+## :viewport
 
 ## :contains()
-**HTML Elements
-```html
-<h1>first Header tag</h1>
-<h1>second header tag</h1>
-<h1>third header of size 32px</h1>
-```
-**Code**
-```js
-// case-sensitive method
-Snizzle("h1:contains('Header')");
-```
-**Output**
-```html
-<!-- case-sensitive -->
-<h1>first Header tag</h1>
-```
-
-## :icontains()
-**HTML Elements**
-```html
-<h1>1 feet is Equal to 12inch</h1>
-<h1>12 inch is equaL to 1feet</h1>
-<h1>1km is equal to 1000meter</h1>
-<h1>1000meter is eQual to 1km</h1>
-```
-**Code**
-```js
-// case-insensitive
-Snizzle("h1:icontains('equal')");
-```
-**Output**
-```html
-<!-- case-insensitive -->
-<h1>1 feet is Equal to 12inch</h1>
-<h1>12 inch is equaL to 1feet</h1>
-<h1>1km is equal to 1000meter</h1>
-<h1>1000meter is eQual to 1km</h1>
-```
-
 ## :match()
-**HTML Elements**
-```html
-<h1>1 feet is Equal to 12inch</h1>
-<h1>12 inch is equaL to 1feet</h1>
-<h1>1km is equal to 1000meter</h1>
-<h1>1000meter is eQual to 1km</h1>
-```
-**Code**
-```js
-Snizzles("h1:match(\\d+inch)");
-```
-**Output**
-```html
-<h1>1 feet is Equal to 12inch</h1>
-<h1>12 inch is equaL to 1feet</h1>
-```
+## :icontains()
 
+## :nth-last-of-type(n)
+## :first-child
+## :first-of-type
+## :last-child
+## :last-of-type
+## :nth-child(n)
+## :nth-of-type(n)
+## :only-child
+## :only-of-type
+## :nth-last-child(n)
+
+## :parent
+## :empty
+## :not()
 ## :lang()
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
-
-## :
-**HTML Elements**
-```html
-```
-**Code**
-```js
-```
-**Output**
-```html
-```
+## :target
+## :focus
+## :checked
+## :enabled
+## :disabled
+## :root
+## :selected
+## :link
+## :filter()
+## :has()
+## :visible
+## :hidden
+## :header
+## :animated
+## :offset
+## :data()
+## :editable
+## :active
+## :inline
+## :charset()
