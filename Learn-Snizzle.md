@@ -1,4 +1,15 @@
+# form
 ## :get
+HTML:
+```html
+```
+Code:
+```js
+```
+Output:
+```html
+```
+
 ## :post
 ## :required
 ## :valid
