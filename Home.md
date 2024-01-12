@@ -48,16 +48,16 @@ Snizzle library includes all types of selectors. This will prove to be a good us
 - `:icontains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-insensitive.
 
 ## CSS3 Pseudo Selectors
-- `:nth-last-of-type(n)`
-- `:first-child`
-- `:first-of-type`
-- `:last-child`
-- `:last-of-type`
-- `:nth-child(n)`
-- `:only-child`
-- `:only-of-type`
-- `:nth-of-type(n)`
-- `:nth-last-child(n)`
+- `:nth-last-of-type(n)` The pattern for matching elements, counting from the end.
+- `:first-child` The first matching element among a group of sibling elements.
+- `:first-of-type` The first element of its typee among a group of sibling elements.
+- `:last-child` The last matching element among a group of sibling elements.
+- `:last-of-type` The last element of its typee among a group of sibling elements.
+- `:nth-child(n)` Takes a single argument that describes a pattern for matching element indices in a list of siblings.
+- `:only-of-type` The represents an element that has no siblings of the same type.
+- `:nth-of-type(n)` The matches elements based on their position among siblings of the same type (tag name).
+- `:nth-last-child(n)` The matches elements based on their position among a group of siblings, counting from the end.
+- `:only-child` The represents an element without any siblings. `:first-child:last-child` or `:nth-child(1):nth-last-child(1)`, but with a lower specificity.
 
 ## Others Pseduo Selectors
 - `:parent` Elements with at least one child node (either text or an element).
