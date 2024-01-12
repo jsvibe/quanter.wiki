@@ -5,3 +5,60 @@
 [![download](https://img.shields.io/badge/download-snizzle-blue?style=flat-square)](https://www.jsdelivr.com/package/npm/snizzle)
 [![npm dependents](https://img.shields.io/librariesio/dependents/npm/snizzle?style=flat-square&color=blue)](https://www.npmjs.com/browse/depended/snizzle)
 [![release date](https://img.shields.io/github/release-date/jqrony/snizzle?style=flat-square&color=blue)](https://github.com/jqrony/snizzle/releases/latest)
+
+[Project Home Page](https://github.com/jqrony/snizzle/wiki/Home) |
+[Source Repository](http://github.com/jqrony/snizzle) |
+[Deployed Source](https://jqrony.github.io/snizzle/dist/snizzle-min.js)
+
+Snizzle library does a lot with less code. It shortens the code used in your projects or web applications. Due to which the performance of your webapp or projects will remain good. It selects advanced and complicated selectors of DOM elements very easily and in less code. This will save you coding time and writing more code.
+
+Snizzle library includes all types of selectors. This will prove to be a good useful library for your web applications and projects.
+
+## Form Pseudo Selectors
+- `get`/`post` Form elements with the specified method `get` or `post`
+- `:required`
+- `:valid`/`:invalid`
+- `:optional`
+- `:name` All form elements or Select elements with `name="username"` named value Like `username`.
+- `:writable` Writable none-readonly/none-disabled Input elements
+- `:input` Input elements
+- `:button` Input elements that are `buttons` or have type "button"
+- `:checkbox`, `:file`, `:image`, `:password`, `:radio`, `:reset`, `:submit`, `:text`, `:search`, `:range`, `:url`, `:color`, `:email`, `:tel`, `:number` Input elements with the specified type.
+
+## Positional Pseudo Selectors
+- `:center` Finds the exact proper middle element with equal both sides
+- `:skip` Skip elements at indexed specified range
+- `:first`/`:last` The first/last matching element
+- `:eq`/`:nth` The nth element; e.g. `:eq(6)` finds the 7th element
+- `:lt`/`:gt` Elements at positions above/below the specified position
+- `:odd`/`:even` Even/odd-numbered elements
+
+## Script Pseudo Selectors
+- `:intscript`/`:extscript` The internal/external script
+- `:json` Script elements with type `application/json`
+- `:module` Script elements with type `module`
+
+## Meta Pseudo Selectors
+- `:theme`
+- `:viewport`
+
+## Containing Pseudo Selectors
+- `:contains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-sensitive.
+- `:match(REGEX)` Elements with textContent containing the word '/(?:foo|bar)/' Regular-expression.
+- `:icontains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-insensitive.
+
+## 
+- `:nth-last-of-type(n)`
+- `:first-child`
+- `:first-of-type`
+- `:last-child`
+- `:last-of-type`
+- `:nth-child(n)`
+- `:only-child`
+- `:only-of-type`
+- `:nth-of-type(n)`
+- `:nth-last-child(n)`
+
+## Others Pseduo Selectors
+- `:`
+- `:`
