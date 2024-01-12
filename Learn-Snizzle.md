@@ -89,25 +89,44 @@ Snizzle(":invalid");
 ## :optional
 ```html
 <!-- HTML -->
+<input type="checkbox" required/>
+<input type="email" disabled/>
+<input type="password" />
+<input type="number" readOnly/>
 ```
 ```js
 // Code Syntax
-Snizzle("");
+Snizzle(":optional");
 ```
 ```html
 <!-- Output -->
+<input type="email" disabled/>
+<input type="password" />
+<input type="number" readOnly/>
 ```
 
 ## :name
 ```html
 <!-- HTML -->
+<input type="password"/>
+<input type="url" name="web-url"/>
+<input type="image"/>
+<input type="number" name="num"/>
 ```
 ```js
 // Code Syntax
-Snizzle("");
+// First method returns all input containing [name] attributes
+Snizzle(":name");
+// Second method returns a specific matching named element
+Snizzle(":name('web-url')");
 ```
 ```html
 <!-- Output -->
+<!-- First -->
+<input type="url" name="web-url"/>
+<input type="number" name="num"/>
+<!-- Second -->
+<input type="url" name="web-url"/>
 ```
 
 ## :writable
@@ -130,13 +149,22 @@ Snizzle(":writable");
 ## :input
 ```html
 <!-- HTML -->
+<textarea></textarea>
+<input type="text"/>
+<select></select>
+<button>submit</button>
 ```
 ```js
 // Code Syntax
-Snizzle("");
+// Returns :input (select, input, button, textarea) elements.
+Snizzle(":input");
 ```
 ```html
 <!-- Output -->
+<textarea></textarea>
+<input type="text"/>
+<select></select>
+<button>submit</button>
 ```
 
 ## :button
