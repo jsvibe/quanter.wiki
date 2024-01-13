@@ -436,23 +436,346 @@ Snizzle(":number");
 
 
 ## :center
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:center");
+```
+```html
+<!-- Output -->
+<li>list 3</li>
+<li>list 4</li>
+```
+
 ## :skip()
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("");
+```
+```html
+<!-- Output -->
+```
+
 ## :first
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:first");
+```
+```html
+<!-- Output -->
+<li>list 1</li>
+```
+
 ## :last
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:last");
+```
+```html
+<!-- Output -->
+<li>list 3</li>
+```
+
 ## :eq()
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:eq(2)");
+```
+```html
+<!-- Output -->
+<li>list 3</li>
+```
+
 ## :nth()
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:nth(1)");
+```
+```html
+<!-- Output -->
+<li>list 2</li>
+```
+
 ## :lt()
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:lt(3)");
+```
+```html
+<!-- Output -->
+<li>list 1</li>
+<li>list 2</li>
+<li>list 3</li>
+```
+
 ## :gt()
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:gt(2)");
+```
+```html
+<!-- Output -->
+<li>list 4</li>
+<li>list 5</li>
+<li>list 6</li>
+```
+
 ## :odd
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:odd()");
+```
+```html
+<!-- Output -->
+<li>list 2</li>
+<li>list 4</li>
+<li>list 6</li>
+```
+
 ## :even
+```html
+<!-- HTML -->
+<ul>
+  <li>list 1</li>
+  <li>list 2</li>
+  <li>list 3</li>
+  <li>list 4</li>
+  <li>list 5</li>
+  <li>list 6</li>
+<ul>
+```
+```js
+// Javascript Code Syntax
+Snizzle("ul li:even");
+```
+```html
+<!-- Output -->
+<li>list 1</li>
+<li>list 3</li>
+<li>list 5</li>
+```
+
+
 
 ## :intscript
+```html
+<!-- HTML -->
+<script src="https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js"></script>
+<script>
+  console.log("Hello Worlds");
+</script>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":intscript");
+```
+```html
+<!-- Output -->
+<script>
+  console.log("Hello Worlds");
+</script>
+```
+
 ## :module
+```html
+<!-- HTML -->
+<script src="https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js"></script>
+<script>
+  console.log("Hello Worlds");
+</script>
+<script src="root/dir/example.js" type="module"></script>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":module");
+```
+```html
+<!-- Output -->
+<script src="root/dir/example.js" type="module"></script>
+```
+
 ## :json
+```html
+<!-- HTML -->
+<script src="https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js"></script>
+<script>
+  console.log("Hello Worlds");
+</script>
+<script type="application/json">{"id":1, "name":"foo", "adult": true}</script>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":json");
+```
+```html
+<!-- Output -->
+<script type="application/json">{"id":1, "name":"foo", "adult": true}</script>
+```
+
 ## :extscript
+```html
+<!-- HTML -->
+<script src="https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js"></script>
+<script>
+  console.log("Hello Worlds");
+</script>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":extscript");
+```
+```html
+<!-- Output -->
+<script src="https://cdn.jsdelivr.net/npm/snizzle/dist/snizzle-min.js"></script>
+```
+
+
+
+
+
 
 ## :theme
+```html
+<!-- HTML -->
+<head>
+   <title>Snizzle</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equive="Content-Type" content="text/html; charset=UTF-8">
+   <meta name="theme-color" content="#0866aa">
+   <meta name="theme-color" content="#0866aa">
+   <meta name="apple-mobile-web-app-status-bar-style" content="#0866aa">
+   <meta name="msapplication-navbutton-color" content="#0866aa">
+   <meta name="color-scheme" content="dark, light">
+   <link rel="manifest" href="/manifest.json">
+</head>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":theme");
+```
+```html
+<!-- Output -->
+<meta name="theme-color" content="#0866aa">
+<meta name="theme-color" content="#0866aa">
+<meta name="apple-mobile-web-app-status-bar-style" content="#0866aa">
+<meta name="msapplication-navbutton-color" content="#0866aa">
+```
 ## :viewport
+```html
+<!-- HTML -->
+<head>
+   <title>Snizzle</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equive="Content-Type" content="text/html; charset=UTF-8">
+   <meta name="theme-color" content="#0866aa">
+   <meta name="theme-color" content="#0866aa">
+   <meta name="apple-mobile-web-app-status-bar-style" content="#0866aa">
+   <meta name="msapplication-navbutton-color" content="#0866aa">
+   <meta name="color-scheme" content="dark, light">
+   <link rel="manifest" href="/manifest.json">
+</head>
+```
+```js
+// Javascript Code Syntax
+Snizzle(":viewport");
+```
+```html
+<!-- Output -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+
+
 
 ## :contains()
 ## :match()
