@@ -9,7 +9,8 @@
 [Project Home Page](https://github.com/jqrony/snizzle/wiki/Home) |
 [Source Repository](http://github.com/jqrony/snizzle) |
 [Deployed Source](https://jqrony.github.io/snizzle/dist/snizzle-min.js) |
-[Learn Snizzle](https://github.com/jqrony/snizzle/wiki/Learn-Snizzle)
+[Learn Snizzle](https://github.com/jqrony/snizzle/wiki/Learn-Snizzle) |
+[Includes Features](https://github.com/jqrony/snizzle/wiki/Included-Features)
 
 Snizzle library includes all types of selectors. This will prove to be a good useful library for your web applications and projects.
 
