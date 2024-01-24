@@ -83,7 +83,7 @@ Snizzle library does a lot with less code. It shortens the code used in your pro
 - `:editable` Containing the `contenteditable=true` attribute.
 - `:active` Focused or active Elements.
 - `:inline` Inline elements (img, input, meta, area...) etc.
-- `:charset(utf-8)` Selects all elements that match the specified charset code.
+- `:charset(utf-8)` Selects all elements that match the specified charset code. (Unavailable 🚫)
 
 ## Combinators
 - `>` The child selector selects all elements that are the children of a specified element.
