@@ -19,11 +19,13 @@ Snizzle library does a lot with less code. It shortens the code used in your pro
 ## Form Pseudo Selectors
 - `:get`/`:post` Form elements with the specified method `get` or `post`
 - `:required` Input required elements.
+- `:readonly` Input readOnly elements.
 - `:valid`/`:invalid` Input valid field elements. / Input invalid field elements.
 - `:optional` Element that does not have the `required` attribute set on it.
 - `:name` All form elements or Select elements with `name="username"` named value Like `username`.
 - `:writable` Writable none-readonly/none-disabled Input elements
 - `:input` Input elements
+- `:default` Input default checked or option default selected elements.
 - `:button` Input elements that are `buttons` or have type "button"
 - `:checkbox`, `:file`, `:image`, `:password`, `:radio`, `:reset`, `:submit`, `:text`, `:search`, `:range`, `:url`, `:color`, `:email`, `:tel`, `:number` Input elements with the specified type.
 
