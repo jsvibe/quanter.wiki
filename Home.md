@@ -112,20 +112,27 @@ Quanter library does a lot with less code. It shortens the code used in your pro
 # API
 How to use and configure Quanter public API
 ## Public API
-#### `Quanter(String selector, DOMNode context, Array results, /* Array seed (optional)*/);`
-The main function for finding elements. Uses querySelectorAll if available.<br>
-**Returns** (Array[]): All elements matching the selector <br/>
-__Parameters__ <br/>
-**selector** A CSS selector or CSS :pseudo <br/>
-**context**  An element, document, or document fragment to use as the context for finding elements. Defaults to `document` <br/>
-**results**  An array or an array-like object, to which Sizzle will append results. <br/>
-**seed(optional)** All document elements list, will set a new Context
+The `Quanter` method allows for flexible element selection using a wide range of selector types:
 
-#### `Quanter.matches(String selector, Array<DOMElement> elements)`
-**Returns** (Array[]): Elements in the array that match the given selector <br/>
-__Parameters__ <br/>
-**selector** A CSS selector or CSS :pseudo <br/>
-**elements** An array of DOMElements to filter against the specified selector
+- ✅ **CSS Selectors**  
+  Supports tag names, class selectors (`.class`), ID selectors (`#id`), attribute selectors (`[attr=value]`), and pseudo-classes (like `:nth-child`, `:first-of-type`, etc.).
+
+- ⚠️ **Limited XPath Support**  
+  Basic XPath expressions are supported, but with limited syntax recognition. Use only for simple XPath needs.
+
+**Best Use:** When your use case involves a mix of CSS-style selectors and simple XPath, and you want to avoid switching methods.
+
+#### Signature and Parameters
+```js
+Quanter(String expr, DOMNode context, Array results, Array seed);
+```
+
+- `selector` [required] A CSS Selector or XPath Expression (comma separated or non-comma separated)
+- `context` [optional] An element, document, or document fragment to use as the context for finding elements.
+- `results` [optional] An optional array to which the matched elements will be added.
+- `seed` [optional] A set of elements to match against
+
+Learn for more [documentation](http://github.com/jsvibe/quanter/wiki)
 
 ### XPath Selector
 
