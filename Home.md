@@ -1,6 +1,6 @@
 [![npm version](https://img.shields.io/npm/v/quanter?style=flat-square&logo=npm)](https://www.npmjs.com/package/quanter)
 [![pseudos](https://img.shields.io/badge/%3Apseudos-80%2B-blue?style=flat-square)](https://github.com/jsvibe/quanter/wiki/Learn-quanter)
-[![cdn link](https://img.shields.io/badge/CDN%20Link-%E2%86%97-blue?style=flat-square&logo=jsdelivr)](https://cdn.jsdelivr.net/npm/quanter/dist/quanter-min.js)
+[![cdn link](https://img.shields.io/badge/CDN%20Link-%E2%86%97-blue?style=flat-square&logo=jsdelivr)](https://www.jsdelivr.com/package/npm/quanter)
 [![followers](https://img.shields.io/github/followers/jsvibe?style=flat-square&logo=github)](https://github.com/jsvibe)
 [![download](https://img.shields.io/badge/download-quanter-blue?style=flat-square&logo=jsdelivr)](https://www.jsdelivr.com/package/npm/quanter)
 [![npm dependents](https://img.shields.io/librariesio/dependents/npm/quanter?style=flat-square&color=blue&logo=npm)](https://www.npmjs.com/browse/depended/quanter)
