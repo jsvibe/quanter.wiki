@@ -15,7 +15,7 @@ Quanter library includes all types of selectors. This will prove to be a good us
 
 Quanter library does a lot with less code. It shortens the code used in your projects or web applications. Due to which the performance of your webapp or projects will remain good. It selects advanced and complicated selectors of DOM elements very easily and in less code. This will save you coding time and writing more code.
 
-## Form Pseudo Selectors
+## Form & CSS3 Pseudo Selectors
 - `:get`/`:post` Form elements with the specified method `get` or `post`
 - `:required` Input required elements.
 - `:read-only` Input readOnly elements.
@@ -64,7 +64,7 @@ Quanter library does a lot with less code. It shortens the code used in your pro
 - `:icontains(TEXT)`  Elements with textContent containing the word 'TEXT'. Case-insensitive.
 - `:ircontains(REGEX)` Elements with textContent containing the word '/(?:foo|bar)/' Regular-expression Case-insensitive.
 
-## CSS3 Pseudo Selectors
+## CSS3 CHILD Pseudo Selectors
 - `:nth-last-of-type(n)` The pattern for matching elements, counting from the end.
 - `:first-child` The first matching element among a group of sibling elements.
 - `:first-of-type` The first element of its typee among a group of sibling elements.
